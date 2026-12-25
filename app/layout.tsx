@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "BranchURL FW probe",
-  description: "Minimal Next.js app with relative metadata URLs, no metadataBase, no VERCEL env access",
+  metadataBase: new URL("https://example.com"),
+  title: "BranchURL FW probe vC",
+  description: "Next.js app with metadataBase set explicitly and an app/opengraph-image.png file convention",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "BranchURL FW probe",
-    description: "Minimal Next.js app with relative metadata URLs",
+    title: "BranchURL FW probe vC",
+    description: "Next.js app with metadataBase set explicitly",
     images: ["/og.png"],
   },
 };
